@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CampusKart | Student Essentials Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="/">
+                <i class="fas fa-graduation-cap me-2"></i>CAMPUSKART
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="/pages/product-listing.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/pages/cart.html">My Cart</a></li>
+                </ul>
+                <div id="navAuth" class="d-flex gap-2">
+                    <a href="/pages/login.html" class="btn btn-outline-light btn-sm">Sign In</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container page-wrap">
+        <section class="hero home-hero mb-5">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-8">
+                    <span class="hero-eyebrow mb-3">Academic Excellence Redefined</span>
+                    <h1 class="display-5 mb-3">Everything Students Need, <br><span class="text-highlight">Delivered
+                            Fast.</span></h1>
+                    <p class="lead mb-4">
+                        Secure stationery, lab manuals, and high-performance tech essentials. Built for the modern
+                        scholar with a seamless MERN-stack experience.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a class="btn btn-light px-4 py-2" href="/pages/product-listing.html">
+                            <i class="fas fa-shopping-bag me-2"></i>Explore Catalog
+                        </a>
+                        <div class="badge-row">
+                            <span class="badge-chip"><i class="fas fa-bolt me-1"></i> 15 Min Delivery</span>
+                            <span class="badge-chip"><i class="fas fa-shield-halved me-1"></i> Verified Sellers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="hero-highlight glass-card">
+                        <h6 class="mb-3 text-uppercase small ls-wide">Quick Categories</h6>
+                        <div class="category-pills">
+                            <a href="#" class="category-pill">Stationery</a>
+                            <a href="#" class="category-pill">Labs</a>
+                            <a href="#" class="category-pill">Electronics</a>
+                            <a href="#" class="category-pill">Dorm Life</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row g-4 mb-5">
+            <div class="col-md-3">
+                <div class="panel-card p-4 h-100 metric-card">
+                    <div class="d-flex justify-content-between">
+                        <p class="metric-label">Departments</p>
+                        <i class="fas fa-layer-group text-brand"></i>
+                    </div>
+                    <h2 class="metric-value mb-0">07+</h2>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="panel-card p-4 h-100 metric-card">
+                    <div class="d-flex justify-content-between">
+                        <p class="metric-label">Active Stock</p>
+                        <i class="fas fa-box-open text-brand-2"></i>
+                    </div>
+                    <h2 class="metric-value mb-0">350+</h2>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="panel-card p-4 h-100 metric-card">
+                    <div class="d-flex justify-content-between">
+                        <p class="metric-label">Security</p>
+                        <i class="fas fa-user-shield text-brand"></i>
+                    </div>
+                    <h2 class="metric-value mb-0">AES-256</h2>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="panel-card p-4 h-100 metric-card">
+                    <div class="d-flex justify-content-between">
+                        <p class="metric-label">Avg Delivery</p>
+                        <i class="fas fa-clock text-brand-2"></i>
+                    </div>
+                    <h2 class="metric-value mb-0">12m</h2>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel-card p-5 mb-5 text-center bg-white border-dashed">
+            <h3 class="section-title mb-3">The Student Commerce Protocol</h3>
+            <p class="text-muted max-w-700 mx-auto">
+                CampusKart optimizes the procurement lifecycle for students. Leveraging a distributed inventory model,
+                we ensure that every textbook, calculator, and lab kit is available within minutes of a request.
+            </p>
+        </section>
+
+        <section class="mb-5">
+            <h3 class="section-title text-center mb-4">Shop by Category</h3>
+            <div class="row g-4 justify-content-center">
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="/pages/product-listing.html?category=Stationery" class="text-decoration-none">
+                        <div class="card h-100 text-center border-0 shadow-sm category-card">
+                            <img src="/images/categories/STATIONERY.png" class="card-img-top p-3" alt="Stationery"
+                                style="height: 180px; object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title text-dark">Stationery</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="/pages/product-listing.html?category=Electronics" class="text-decoration-none">
+                        <div class="card h-100 text-center border-0 shadow-sm category-card">
+                            <img src="/images/categories/ELECTRONICS.png" class="card-img-top p-3" alt="Electronics"
+                                style="height: 180px; object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title text-dark">Electronics</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="/pages/product-listing.html?category=Bags" class="text-decoration-none">
+                        <div class="card h-100 text-center border-0 shadow-sm category-card">
+                            <img src="/images/categories/BAGS.png" class="card-img-top p-3" alt="Bags"
+                                style="height: 180px; object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title text-dark">Bags</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="/pages/product-listing.html?category=Lifestyle" class="text-decoration-none">
+                        <div class="card h-100 text-center border-0 shadow-sm category-card">
+                            <img src="/images/categories/LIFESTYLE.png" class="card-img-top p-3" alt="Lifestyle"
+                                style="height: 180px; object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title text-dark">Lifestyle</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="/pages/product-listing.html?category=Campus Essentials" class="text-decoration-none">
+                        <div class="card h-100 text-center border-0 shadow-sm category-card">
+                            <img src="/images/categories/CAMPUS ESSENTIALS.png" class="card-img-top p-3"
+                                alt="Campus Essentials" style="height: 180px; object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title text-dark">Campus Essentials</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="/pages/product-listing.html?category=Lab Essentials" class="text-decoration-none">
+                        <div class="card h-100 text-center border-0 shadow-sm category-card">
+                            <img src="/images/categories/LAB ESSENTIALS.png" class="card-img-top p-3"
+                                alt="Lab Essentials" style="height: 180px; object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title text-dark">Lab Essentials</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer py-5 border-top">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-md-start">
+                    <p class="mb-0">© 2026 CampusKart </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <span class="text-muted small">Powered by MERN Stack Intelligence</span>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+
+</html>
